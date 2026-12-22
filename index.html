@@ -375,7 +375,7 @@
             <span class="digest-chip crit" id="bannerCritical" style="display:none"></span>
           </div>
           <div class="archive-picker" aria-label="Choose archive date">
-            <select class="archive-select" id="archiveSelect"><option value="latest">Latest digest</option></select>
+            <select class="archive-select" id="archiveSelect" aria-label="Digest date"><option value="latest">Latest digest</option></select>
             <button class="archive-btn" id="loadArchiveBtn">Load date</button>
           </div>
         </div>
@@ -435,7 +435,7 @@
   </main>
 
   <script>
-    const state = { allItems: [], visibleItems: [], metadata: {}, importance: 'all', category: 'all', query: '', weeklyTrends: [], sourceQuality: [], archives: [], selectedArchive: 'latest' };
+    const state = { categories: [], allItems: [], visibleItems: [], metadata: {}, importance: 'all', category: 'all', query: '', weeklyTrends: [], sourceQuality: [], archives: [], selectedArchive: 'latest' };
     const fallbackData = {
       metadata: { name: 'AI Yesterday', generated_at: new Date().toISOString(), coverage_date: '2026-06-03', source_count: 10, feed_items_scanned: 0, item_count: 3, mode: 'inline_demo' },
       categories: ['Models', 'Products', 'Policy'],
