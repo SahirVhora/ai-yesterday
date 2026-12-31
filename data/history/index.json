@@ -1,6 +1,14 @@
 {
   "archives": [
     {
+      "date": "2026-12-30",
+      "file": "data/history/2026-12-30.json",
+      "item_count": 16,
+      "critical_count": 0,
+      "mode": "live",
+      "generated_at": "2026-12-31T15:07:59.644410Z"
+    },
+    {
       "date": "2026-12-29",
       "file": "data/history/2026-12-29.json",
       "item_count": 24,
